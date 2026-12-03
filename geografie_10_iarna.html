@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teza de iarnă — Geografie, Clasa a X-a (100 de itemi interactivi)</title>
+  <style>
+    :root {
+      --primary: #1e3a5f;
+      --primary-hover: #142842;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --green-border: #bbf7d0;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --red: #b91c1c;
+      --red-soft: #fef2f2;
+      --red-border: #fecaca;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, #1e3a5f 0%, #0f4c75 60%, #0284c7 100%);
+      color: #fff;
+      padding: 22px 20px 24px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.14);
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .hero-pill {
+      display: inline-block;
+      background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      margin: 0 0 4px;
+      font-size: 24px;
+      font-weight: 800;
+    }
+    .hero p {
+      margin: 0;
+      color: #e0f2fe;
+      font-size: 14px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .progress-pill {
+      background: rgba(15, 23, 42, 0.35);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 12px;
+      padding: 8px 14px;
+      min-width: 190px;
+      font-size: 13px;
+    }
+    .progress-bar-bg {
+      height: 6px;
+      background: rgba(255,255,255,0.25);
+      border-radius: 99px;
+      margin-top: 5px;
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      background: #4ade80;
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border: none;
+      border-radius: 9px;
+      padding: 10px 18px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-accent:hover { background: #0369a1; }
+    .btn-green { background: var(--green); color: #fff; }
+    .btn-green:hover { background: #166534; }
+    .btn-sim { background: #f59e0b; color: #0f172a; }
+    .btn-sim:hover { background: #d97706; color: #fff; }
+    .btn-outline {
+      background: #fff;
+      color: var(--primary);
+      border: 1.5px solid var(--border);
+    }
+    .btn-outline:hover { border-color: var(--primary); background: #f8fafc; }
+    .btn-ghost-light {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 8px 13px;
+      font-size: 13px;
+    }
+    .btn-ghost-light:hover { background: rgba(255,255,255,0.24); }
+    .btn-sm { padding: 7px 12px; font-size: 13px; }
+
+    /* Layout */
+    .container {
+      max-width: 1120px;
+      margin: 20px auto 48px;
+      padding: 0 16px;
+    }
+
+    /* Mode & Filter Panel */
+    .panel {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 16px 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+      margin-bottom: 18px;
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .filter-row:last-child { margin-bottom: 0; }
+    .filter-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      min-width: 82px;
+    }
+    .chip {
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      color: #334155;
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.12s;
+    }
+    .chip:hover { border-color: var(--accent); color: var(--accent); }
+    .chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    /* Item Navigator Strip */
+    .nav-grid-wrap {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #e2e8f0;
+    }
+    .nav-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .num-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      max-height: 118px;
+      overflow-y: auto;
+      padding: 2px;
+    }
+    .num-btn {
+      width: 34px;
+      height: 30px;
+      border-radius: 7px;
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+      color: #334155;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      transition: all 0.12s;
+    }
+    .num-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .num-btn.done {
+      background: var(--green-soft);
+      border-color: #86efac;
+      color: #166534;
+    }
+    .num-btn.current {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 0 0 2px rgba(30, 58, 95, 0.25);
+    }
+    .num-btn.has-img::after {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #0284c7;
+      position: absolute;
+      top: 2px;
+      right: 2px;
+    }
+    .num-btn.current.has-img::after { background: #7dd3fc; }
+
+    /* Simulation Banner */
+    .sim-bar {
+      background: #fffbeb;
+      border: 1.5px solid #fcd34d;
+      border-radius: 12px;
+      padding: 12px 18px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .sim-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 700;
+      color: #92400e;
+    }
+    .sim-timer {
+      background: #0f172a;
+      color: #fff;
+      font-family: Consolas, monospace;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 14px;
+    }
+
+    /* Item Card */
+    .item-card {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 24px 28px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+    }
+    .item-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .tag-id { background: var(--primary); color: #fff; }
+    .tag-dom-cunoastere { background: #dcfce7; color: #166534; }
+    .tag-dom-aplicare { background: #e0f2fe; color: #075985; }
+    .tag-dom-integrare { background: #f3e8ff; color: #6b21a8; }
+    .tag-tema { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+    .tag-pts { background: #fef3c7; color: #92400e; }
+
+    .item-unit {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .item-prompt {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 16px;
+      white-space: pre-line;
+    }
+
+    .quote-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 13px 16px;
+      margin-bottom: 16px;
+      font-size: 14.3px;
+      color: #1e293b;
+      white-space: pre-line;
+    }
+
+    /* Images */
+    .img-wrap {
+      text-align: center;
+      margin: 14px 0 18px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .img-wrap img {
+      max-width: 100%;
+      max-height: 430px;
+      height: auto;
+      border-radius: 8px;
+      cursor: zoom-in;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+    }
+    .img-caption {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .multi-img-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 14px 0 18px;
+    }
+    .multi-img-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+    }
+    .multi-img-card img {
+      max-height: 150px;
+      max-width: 100%;
+      cursor: zoom-in;
+    }
+    .multi-img-card span {
+      display: block;
+      margin-top: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* Hint box */
+    .hint-toggle-row {
+      margin-bottom: 14px;
+    }
+    .hint-content {
+      margin-top: 8px;
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      border-left: 4px solid #f59e0b;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 13.8px;
+      color: #78350f;
+      white-space: pre-line;
+      display: none;
+    }
+    .hint-content.show { display: block; }
+
+    /* Interactive Question Controls */
+    input[type="text"], select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 14.5px;
+      color: var(--text);
+      background: #fff;
+      font-family: inherit;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+    }
+
+    /* MCQ */
+    .mcq-block {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 13px 15px;
+      margin-bottom: 12px;
+    }
+    .mcq-q { font-weight: 600; margin-bottom: 9px; font-size: 14.5px; }
+    .mcq-opts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .mcq-opt {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 9px 12px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .mcq-opt:hover { border-color: var(--accent); background: #f0f9ff; }
+    .mcq-opt input { width: auto; margin: 0; accent-color: var(--accent); }
+    .mcq-opt.is-ok { background: var(--green-soft); border-color: #22c55e; color: #14532d; font-weight: 600; }
+    .mcq-opt.is-bad { background: var(--red-soft); border-color: #ef4444; color: #991b1b; }
+
+    /* Match */
+    .match-row {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 12px;
+      align-items: center;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 8px;
+    }
+    .match-row.is-ok { background: var(--green-soft); border-color: #86efac; }
+    .match-row.is-bad { background: var(--red-soft); border-color: #fca5a5; }
+    .match-feedback {
+      grid-column: 1 / -1;
+      font-size: 12.8px;
+      font-weight: 600;
+      color: var(--red);
+      margin-top: -4px;
+    }
+
+    /* TF / DaNu */
+    .tf-row {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 13px 15px;
+      margin-bottom: 11px;
+    }
+    .tf-row.is-ok { background: var(--green-soft); border-color: #86efac; }
+    .tf-row.is-bad { background: var(--red-soft); border-color: #fca5a5; }
+    .tf-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .tf-text { font-size: 14.5px; flex: 1; }
+    .tf-text u { text-decoration-color: #dc2626; text-decoration-thickness: 2px; font-weight: 600; }
+    .tf-btns { display: flex; gap: 6px; flex-shrink: 0; }
+    .tf-btn {
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 13.5px;
+    }
+    .tf-btn.selected { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .tf-fix-wrap { margin-top: 10px; }
+
+    /* Problem & Structured */
+    .prob-input-row {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 12px;
+      align-items: center;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 9px;
+    }
+    .prob-input-row.is-ok { background: var(--green-soft); border-color: #86efac; }
+    .prob-input-row.is-bad { background: var(--red-soft); border-color: #fca5a5; }
+    .part-block {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 13px 15px;
+      margin-bottom: 12px;
+    }
+    .part-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 14.3px;
+      margin-bottom: 8px;
+    }
+    .part-pts-badge {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: #e2e8f0;
+      padding: 2px 8px;
+      border-radius: 99px;
+      white-space: nowrap;
+    }
+
+    /* Model & Self-Assessment Box */
+    .model-box {
+      margin-top: 10px;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      border-left: 4px solid var(--green);
+      border-radius: 8px;
+      padding: 10px 13px;
+      font-size: 13.7px;
+      color: #14532d;
+      white-space: pre-line;
+    }
+    .self-score-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      font-size: 12.8px;
+      color: #334155;
+      font-weight: 600;
+    }
+    .pt-chip {
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+      color: #1e293b;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .pt-chip.active {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+    }
+
+    .barem-summary {
+      margin-top: 16px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 13px 16px;
+      font-size: 13.8px;
+      color: #1e3a5f;
+      white-space: pre-line;
+    }
+    .score-result-pill {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13.5px;
+      margin-bottom: 6px;
+    }
+
+    /* Footer Actions */
+    .item-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.9);
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      cursor: zoom-out;
+    }
+    .lightbox.show { display: flex; }
+    .lightbox img {
+      max-width: 95vw;
+      max-height: 92vh;
+      border-radius: 10px;
+      background: #fff;
+      padding: 6px;
+    }
+
+    /* Simulation Report */
+    .report-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+    }
+    .report-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 18px 0;
+    }
+    .stat-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+    }
+    .stat-val {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .stat-lbl { font-size: 13px; color: var(--muted); }
+
+    .hidden { display: none !important; }
+    .error-banner {
+      background: var(--red-soft);
+      border: 1.5px solid #f87171;
+      color: var(--red);
+      padding: 18px;
+      border-radius: 12px;
+      margin: 20px 0;
+      font-size: 14.5px;
+    }
+
+    @media (max-width: 760px) {
+      .mcq-opts, .match-row, .prob-input-row, .report-grid { grid-template-columns: 1fr; }
+      .multi-img-grid { grid-template-columns: 1fr 1fr; }
+      .item-card { padding: 18px 16px; }
+      .tf-top { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-pill">Geografie • Clasa a X-a • Sesiunea de iarnă</div>
+        <h1>Antrenor Interactiv pentru Teza de Iarnă (100 de itemi)</h1>
+        <p>Exersează pe domenii, pe teme sau generează o simulare completă de teză cu barem și autoverificare.</p>
+      </div>
+      <div class="hero-actions">
+        <div class="progress-pill">
+          <div style="display:flex; justify-content:space-between; gap:8px;">
+            <span>Progres exersare</span>
+            <strong id="progText">0 / 100</strong>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="progFill"></div>
+          </div>
+        </div>
+        <button id="btnStartSim" class="btn btn-sim">⚡ Simulează o teză</button>
+        <button id="btnResetProg" class="btn btn-ghost-light" title="Șterge progresul salvat">↻ Reset</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="missingDataError" class="error-banner hidden">
+      <strong>Lipsesc fișierele de date!</strong> Asigură-te că în același folder cu <code>geografie_10_iarna.html</code> se află și fișierele:
+      <code>geo10_imagini.js</code>, <code>geo10_cunoastere.js</code>, <code>geo10_aplicare.js</code> și <code>geo10_integrare.js</code>.
+    </div>
+
+    <!-- SIMULATION ACTIVE BAR -->
+    <div id="simBar" class="sim-bar hidden">
+      <div class="sim-meta">
+        <span>📝 MOD SIMULARE TEZĂ DE IARNĂ</span>
+        <span id="simStepLbl">Item 1 / 9</span>
+        <span id="simScoreLbl">Punctaj curent: 0 / 0 p.</span>
+        <span class="sim-timer" id="simTimer">90:00</span>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="btnFinishSim" class="btn btn-green btn-sm">Finalizează simularea ✓</button>
+        <button id="btnExitSim" class="btn btn-outline btn-sm">Ieși la banca completă</button>
+      </div>
+    </div>
+
+    <!-- TRAINING FILTER PANEL -->
+    <section id="filterPanel" class="panel">
+      <div class="filter-row">
+        <span class="filter-label">Domeniu:</span>
+        <button class="chip active" data-dom="all">Toate (100)</button>
+        <button class="chip" data-dom="cunoastere">Cunoaștere și înțelegere (35)</button>
+        <button class="chip" data-dom="aplicare">Aplicare și operare (40)</button>
+        <button class="chip" data-dom="integrare">Integrare și transfer (25)</button>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">Temă:</span>
+        <button class="chip active" data-tema="all">Toate temele</button>
+        <button class="chip" data-tema="univers">Univers &amp; Pământ</button>
+        <button class="chip" data-tema="harta">Hartă, scară &amp; oră</button>
+        <button class="chip" data-tema="litosfera">Litosferă &amp; relief major</button>
+        <button class="chip" data-tema="exogen">Procese exogene</button>
+        <button class="chip" data-tema="atmosfera">Atmosferă &amp; hazarduri</button>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">Filtru rapid:</span>
+        <button class="chip active" data-extra="all">Toți</button>
+        <button class="chip" data-extra="todo">Nerezolvați</button>
+        <button class="chip" data-extra="img">Cu imagini / scheme</button>
+        <button class="chip" data-extra="calc">Probleme de calcul</button>
+        <button id="btnRandomItem" class="btn btn-accent btn-sm" style="margin-left:auto;">🎲 Item aleatoriu</button>
+      </div>
+
+      <div class="nav-grid-wrap">
+        <div class="nav-header">
+          <span id="filterCountLbl">Se afișează 100 de itemi (punctul albastru indică imagine/schemă, verde = exersat)</span>
+        </div>
+        <div id="numGrid" class="num-grid"></div>
+      </div>
+    </section>
+
+    <!-- ITEM WORKSPACE -->
+    <section id="itemWorkspace"></section>
+
+    <!-- SIMULATION REPORT -->
+    <section id="simReport" class="hidden"></section>
+  </main>
+
+  <!-- IMAGE LIGHTBOX -->
+  <div id="lightbox" class="lightbox" title="Click oriunde pentru a închide">
+    <img id="lightboxImg" src="" alt="Mărire imagine" />
+  </div>
+
+  <!-- DATA SCRIPTS -->
+  <script src="geo10_imagini.js"></script>
+  <script src="geo10_cunoastere.js"></script>
+  <script src="geo10_aplicare.js"></script>
+  <script src="geo10_integrare.js"></script>
+
+<script>
+(function() {
+  const $ = (id) => document.getElementById(id);
+
+  if (!window.GEO10_CUNOASTERE || !window.GEO10_APLICARE || !window.GEO10_INTEGRARE || !window.GEO10_IMAGES) {
+    $("missingDataError").classList.remove("hidden");
+    $("filterPanel").classList.add("hidden");
+    return;
+  }
+
+  const ALL_ITEMS = [
+    ...window.GEO10_CUNOASTERE,
+    ...window.GEO10_APLICARE,
+    ...window.GEO10_INTEGRARE
+  ].sort((a, b) => a.id - b.id);
+
+  const IMGS = window.GEO10_IMAGES;
+  const STORAGE_KEY = "geo10_iarna_v1_progress";
+
+  const DOMAIN_NAMES = {
+    cunoastere: "Cunoaștere și înțelegere",
+    aplicare: "Aplicare și operare",
+    integrare: "Integrare și transfer"
+  };
+
+  const TEMA_NAMES = {
+    univers: "Univers & Pământ",
+    harta: "Hartă, scară & oră",
+    litosfera: "Litosferă & relief major",
+    exogen: "Procese exogene",
+    atmosfera: "Atmosferă & hazarduri"
+  };
+
+  let progress = loadProgress(); // { [id]: { done: true, earned: num, max: num } }
+
+  let app = {
+    mode: "train", // "train" | "sim"
+    filters: { dom: "all", tema: "all", extra: "all" },
+    filteredList: ALL_ITEMS.slice(),
+    currentIdx: 0,
+    // Simulation state
+    simItems: [],
+    simIdx: 0,
+    simTimerSec: 90 * 60,
+    simTimerId: null,
+    // Per-session answers & verification state keyed by item.id
+    sessionAns: {},
+    verified: {},
+    selfScores: {} // { [itemId]: { [partIdx]: pts } }
+  };
+
+  function loadProgress() {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function saveProgress() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+    } catch (e) {}
+    updateHeroProgress();
+  }
+
+  function updateHeroProgress() {
+    const doneCount = Object.values(progress).filter(v => v && v.done).length;
+    $("progText").textContent = `${doneCount} / ${ALL_ITEMS.length}`;
+    $("progFill").style.width = `${Math.round((doneCount / ALL_ITEMS.length) * 100)}%`;
+  }
+
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function normAnswer(s) {
+    return String(s || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function hasImage(it) {
+    return Boolean(it.imgKey || (it.images && it.images.length));
+  }
+
+  function shuffleArr(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  // =========================================================================
+  // FILTERING & NAVIGATION
+  // =========================================================================
+  function applyFilters(keepId) {
+    const { dom, tema, extra } = app.filters;
+    app.filteredList = ALL_ITEMS.filter(it => {
+      if (dom !== "all" && it.domain !== dom) return false;
+      if (tema !== "all" && it.tema !== tema) return false;
+      if (extra === "todo" && progress[it.id] && progress[it.id].done) return false;
+      if (extra === "img" && !hasImage(it)) return false;
+      if (extra === "calc" && it.type !== "problem") return false;
+      return true;
+    });
+
+    if (keepId) {
+      const foundIdx = app.filteredList.findIndex(x => x.id === keepId);
+      app.currentIdx = foundIdx >= 0 ? foundIdx : 0;
+    } else {
+      app.currentIdx = 0;
+    }
+
+    renderNumGrid();
+    renderCurrentItem();
+  }
+
+  function renderNumGrid() {
+    const grid = $("numGrid");
+    const list = app.mode === "sim" ? app.simItems : app.filteredList;
+    const curIdx = app.mode === "sim" ? app.simIdx : app.currentIdx;
+
+    if (app.mode === "train") {
+      $("filterCountLbl").textContent = `Se afișează ${list.length} itemi din 100 (punct albastru = are imagine/schemă, verde = exersat)`;
+    }
+
+    if (!list.length) {
+      grid.innerHTML = '<span style="font-size:13px; color:#64748b;">Niciun item nu corespunde filtrelor selectate.</span>';
+      return;
+    }
+
+    let html = "";
+    list.forEach((it, idx) => {
+      const isCur = idx === curIdx;
+      const isDone = app.mode === "sim"
+        ? Boolean(app.verified[it.id])
+        : Boolean(progress[it.id] && progress[it.id].done);
+      const cls = [
+        "num-btn",
+        isDone ? "done" : "",
+        isCur ? "current" : "",
+        hasImage(it) ? "has-img" : ""
+      ].filter(Boolean).join(" ");
+      const lbl = app.mode === "sim" ? String(idx + 1) : String(it.id).padStart(2, "0");
+      html += `<button class="${cls}" data-idx="${idx}" title="Item ${it.id} (${it.points}p)">${lbl}</button>`;
+    });
+    grid.innerHTML = html;
+
+    grid.querySelectorAll("button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.getAttribute("data-idx"));
+        if (app.mode === "sim") {
+          app.simIdx = idx;
+        } else {
+          app.currentIdx = idx;
+        }
+        renderNumGrid();
+        renderCurrentItem();
+      });
+    });
+  }
+
+  // Filter chip listeners
+  document.querySelectorAll(".chip[data-dom]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".chip[data-dom]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      app.filters.dom = btn.getAttribute("data-dom");
+      applyFilters();
+    });
+  });
+  document.querySelectorAll(".chip[data-tema]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".chip[data-tema]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      app.filters.tema = btn.getAttribute("data-tema");
+      applyFilters();
+    });
+  });
+  document.querySelectorAll(".chip[data-extra]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".chip[data-extra]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      app.filters.extra = btn.getAttribute("data-extra");
+      applyFilters();
+    });
+  });
+
+  $("btnRandomItem").addEventListener("click", () => {
+    if (!app.filteredList.length) return;
+    const rnd = Math.floor(Math.random() * app.filteredList.length);
+    app.currentIdx = rnd;
+    renderNumGrid();
+    renderCurrentItem();
+  });
+
+  $("btnResetProg").addEventListener("click", () => {
+    if (!confirm("Vrei să ștergi progresul salvat pe acest calculator și să reiei de la 0 / 100?")) return;
+    progress = {};
+    app.sessionAns = {};
+    app.verified = {};
+    app.selfScores = {};
+    saveProgress();
+    renderNumGrid();
+    renderCurrentItem();
+  });
+
+  // =========================================================================
+  // SIMULATION MODE
+  // =========================================================================
+  function startSimulation() {
+    const cPool = shuffleArr(window.GEO10_CUNOASTERE);
+    const aCalc = shuffleArr(window.GEO10_APLICARE.filter(x => x.type === "problem"));
+    const aVis = shuffleArr(window.GEO10_APLICARE.filter(x => hasImage(x)));
+    const aOther = shuffleArr(window.GEO10_APLICARE.filter(x => x.type !== "problem" && !hasImage(x)));
+    const iPool = shuffleArr(window.GEO10_INTEGRARE);
+
+    const chosen = [
+      ...cPool.slice(0, 3),
+      ...aCalc.slice(0, 2),
+      ...aVis.slice(0, 1),
+      ...aOther.slice(0, 1),
+      ...iPool.slice(0, 2)
+    ];
+
+    app.mode = "sim";
+    app.simItems = chosen;
+    app.simIdx = 0;
+    app.simTimerSec = 90 * 60;
+    // Clear session state for chosen items so simulation starts fresh
+    chosen.forEach(it => {
+      delete app.sessionAns[it.id];
+      delete app.verified[it.id];
+      delete app.selfScores[it.id];
+    });
+
+    if (app.simTimerId) clearInterval(app.simTimerId);
+    updateSimTimer();
+    app.simTimerId = setInterval(() => {
+      if (app.mode !== "sim") return;
+      app.simTimerSec = Math.max(0, app.simTimerSec - 1);
+      updateSimTimer();
+    }, 1000);
+
+    $("filterPanel").classList.add("hidden");
+    $("simReport").classList.add("hidden");
+    $("simBar").classList.remove("hidden");
+    $("itemWorkspace").classList.remove("hidden");
+
+    updateSimBar();
+    renderCurrentItem();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function updateSimTimer() {
+    const m = Math.floor(app.simTimerSec / 60);
+    const s = app.simTimerSec % 60;
+    $("simTimer").textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  }
+
+  function computeSimScore() {
+    let earned = 0, max = 0;
+    app.simItems.forEach(it => {
+      max += it.points;
+      if (app.verified[it.id]) {
+        earned += getItemEarnedPoints(it);
+      }
+    });
+    return { earned, max };
+  }
+
+  function updateSimBar() {
+    if (app.mode !== "sim") return;
+    $("simStepLbl").textContent = `Item ${app.simIdx + 1} / ${app.simItems.length}`;
+    const sc = computeSimScore();
+    $("simScoreLbl").textContent = `Punctaj verificat: ${sc.earned} / ${sc.max} p.`;
+  }
+
+  function exitSimulation() {
+    app.mode = "train";
+    if (app.simTimerId) clearInterval(app.simTimerId);
+    $("simBar").classList.add("hidden");
+    $("simReport").classList.add("hidden");
+    $("filterPanel").classList.remove("hidden");
+    $("itemWorkspace").classList.remove("hidden");
+    renderNumGrid();
+    renderCurrentItem();
+  }
+
+  function estimateGrade(pct) {
+    if (pct === 0) return 1;
+    if (pct < 12) return 2;
+    if (pct < 20) return 3;
+    if (pct < 30) return 4;
+    if (pct < 44) return 5;
+    if (pct < 58) return 6;
+    if (pct < 72) return 7;
+    if (pct < 85) return 8;
+    if (pct < 94) return 9;
+    return 10;
+  }
+
+  function finishSimulation() {
+    if (app.simTimerId) clearInterval(app.simTimerId);
+    // Auto-verify any unverified items in sim
+    app.simItems.forEach(it => {
+      if (!app.verified[it.id]) {
+        app.verified[it.id] = true;
+      }
+    });
+    const sc = computeSimScore();
+    const pct = sc.max > 0 ? Math.round((sc.earned / sc.max) * 100) : 0;
+    const grade = estimateGrade(pct);
+
+    let rowsHtml = "";
+    app.simItems.forEach((it, idx) => {
+      const ep = getItemEarnedPoints(it);
+      rowsHtml += `<div style="display:flex; justify-content:space-between; align-items:center; padding:9px 12px; border-bottom:1px solid #e2e8f0; font-size:14px;">
+        <div><strong>#${idx + 1} — Item ${it.id}</strong> (${DOMAIN_NAMES[it.domain]} • ${TEMA_NAMES[it.tema]})</div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <strong>${ep} / ${it.points} p.</strong>
+          <button class="btn btn-outline btn-sm rep-jump" data-idx="${idx}">Vezi</button>
+        </div>
+      </div>`;
+    });
+
+    $("simReport").innerHTML = `
+      <div class="report-card">
+        <div class="tag tag-dom-aplicare" style="display:inline-block; margin-bottom:8px;">Raport Simulare Teză de Iarnă</div>
+        <h2 style="margin:0 0 6px; color:var(--primary);">Simulare finalizată!</h2>
+        <p style="margin:0; color:var(--muted); font-size:14.5px;">Notă: Pentru itemii deschiși, asigură-te că ai apăsat butoanele de autoevaluare (+1p, +2p...) după compararea cu baremul. Poți deschide orice item cu butonul „Vezi” pentru a-ți ajusta autoevaluarea.</p>
+        <div class="report-grid">
+          <div class="stat-box">
+            <div class="stat-val">${sc.earned} / ${sc.max}</div>
+            <div class="stat-lbl">Punctaj acumulat</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">${pct}%</div>
+            <div class="stat-lbl">Procentaj realizare</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">Nota ${grade}</div>
+            <div class="stat-lbl">Estimare orientativă</div>
+          </div>
+        </div>
+        <div style="border:1px solid #e2e8f0; border-radius:10px; overflow:hidden; margin-bottom:18px;">${rowsHtml}</div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button id="btnNewSim" class="btn btn-sim">⚡ Generează o teză nouă</button>
+          <button id="btnReportExit" class="btn btn-primary">Înapoi la banca de 100 de itemi</button>
+        </div>
+      </div>
+    `;
+
+    $("itemWorkspace").classList.add("hidden");
+    $("simReport").classList.remove("hidden");
+
+    $("btnNewSim").addEventListener("click", startSimulation);
+    $("btnReportExit").addEventListener("click", exitSimulation);
+    $("simReport").querySelectorAll(".rep-jump").forEach(btn => {
+      btn.addEventListener("click", () => {
+        app.simIdx = Number(btn.getAttribute("data-idx"));
+        $("simReport").classList.add("hidden");
+        $("itemWorkspace").classList.remove("hidden");
+        updateSimBar();
+        renderCurrentItem();
+      });
+    });
+  }
+
+  $("btnStartSim").addEventListener("click", startSimulation);
+  $("btnExitSim").addEventListener("click", exitSimulation);
+  $("btnFinishSim").addEventListener("click", finishSimulation);
+
+  // =========================================================================
+  // SCORING ENGINE
+  // =========================================================================
+  function getItemEarnedPoints(it) {
+    const ans = app.sessionAns[it.id] || {};
+    const selfMap = app.selfScores[it.id] || {};
+
+    if (it.type === "mcq") {
+      let pts = 0;
+      it.questions.forEach((q, idx) => {
+        if (ans[idx] === q.ans) pts += 1;
+      });
+      return Math.min(it.points, pts);
+    }
+
+    if (it.type === "match") {
+      let ok = 0;
+      it.pairs.forEach((p, idx) => {
+        if (ans[idx] === p.ans) ok += 1;
+      });
+      // Scale proportionally if barem includes extra points for naming group titles on paper
+      if (it.pairs.length === it.points) return ok;
+      return Math.round((ok / it.pairs.length) * it.points);
+    }
+
+    if (it.type === "tf") {
+      let pts = 0;
+      it.statements.forEach((st, idx) => {
+        const chosen = ans["c_" + idx];
+        if (chosen === st.ans) {
+          if (st.ans === "A" || st.ans === "Da") {
+            pts += st.pts;
+          } else {
+            pts += 1; // 1p auto for F/Nu + self-checked 1p for correction
+            if (selfMap[idx] !== undefined) pts += selfMap[idx];
+          }
+        }
+      });
+      return Math.min(it.points, pts);
+    }
+
+    if (it.type === "problem") {
+      let ok = 0;
+      it.inputs.forEach((inp, idx) => {
+        const u = normAnswer(ans["in_" + idx]);
+        const acc = inp.accept.map(normAnswer);
+        if (u && acc.includes(u)) ok += 1;
+      });
+      if (selfMap.override !== undefined) return selfMap.override;
+      return Math.round((ok / it.inputs.length) * it.points);
+    }
+
+    if (it.type === "structured") {
+      let pts = 0;
+      it.parts.forEach((p, idx) => {
+        if (selfMap[idx] !== undefined) pts += selfMap[idx];
+      });
+      return Math.min(it.points, pts);
+    }
+
+    return 0;
+  }
+
+  // =========================================================================
+  // RENDER CURRENT ITEM
+  // =========================================================================
+  function getActiveListAndIndex() {
+    return app.mode === "sim"
+      ? { list: app.simItems, idx: app.simIdx }
+      : { list: app.filteredList, idx: app.currentIdx };
+  }
+
+  function renderCurrentItem() {
+    const { list, idx } = getActiveListAndIndex();
+    const ws = $("itemWorkspace");
+
+    if (!list.length) {
+      ws.innerHTML = `<div class="item-card" style="text-align:center; padding:40px;">
+        <h2 style="color:var(--primary); margin:0 0 8px;">Nu există itemi pentru această combinație de filtre</h2>
+        <p style="color:var(--muted);">Alege „Toate” la unul dintre filtre pentru a vedea itemii disponibili.</p>
+      </div>`;
+      return;
+    }
+
+    const it = list[idx];
+    const ans = app.sessionAns[it.id] || (app.sessionAns[it.id] = {});
+    const isVer = Boolean(app.verified[it.id]);
+    const selfMap = app.selfScores[it.id] || (app.selfScores[it.id] = {});
+
+    let html = `<div class="item-card">`;
+
+    // Header meta
+    html += `<div class="item-meta">
+      <div class="meta-tags">
+        <span class="tag tag-id">ITEM ${String(it.id).padStart(2, "0")}</span>
+        <span class="tag tag-dom-${it.domain}">${DOMAIN_NAMES[it.domain]}</span>
+        <span class="tag tag-tema">${TEMA_NAMES[it.tema]}</span>
+        <span class="tag tag-pts">${it.points} puncte</span>
+      </div>
+      <div style="font-size:13px; color:#64748b; font-weight:600;">
+        ${app.mode === "sim" ? `Simulare: ${idx + 1} / ${list.length}` : `Poziția ${idx + 1} / ${list.length}`}
+      </div>
+    </div>`;
+
+    html += `<div class="item-unit"><strong>Unitatea de conținut:</strong> ${escapeHtml(it.unit)}</div>`;
+
+    // Quote if present
+    if (it.quote) {
+      html += `<div class="quote-box">${escapeHtml(it.quote)}</div>`;
+    }
+
+    // Single Image if present
+    if (it.imgKey && IMGS[it.imgKey]) {
+      html += `<div class="img-wrap">
+        <img src="${IMGS[it.imgKey]}" alt="Imagine Item ${it.id}" class="zoomable-img" />
+        <div class="img-caption">Click pe imagine pentru a o mări pe tot ecranul</div>
+      </div>`;
+    }
+
+    // Multi images (Item 93)
+    if (it.images && it.images.length) {
+      html += `<div class="multi-img-grid">`;
+      it.images.forEach(imObj => {
+        if (IMGS[imObj.key]) {
+          html += `<div class="multi-img-card">
+            <img src="${IMGS[imObj.key]}" alt="${escapeHtml(imObj.caption)}" class="zoomable-img" />
+            <span>${escapeHtml(imObj.caption)}</span>
+          </div>`;
+        }
+      });
+      html += `</div>`;
+    }
+
+    html += `<div class="item-prompt">${escapeHtml(it.prompt)}</div>`;
+
+    // Hint toggle if present
+    if (it.hint) {
+      html += `<div class="hint-toggle-row">
+        <button type="button" id="btnToggleHint" class="btn btn-outline btn-sm">💡 Arată formula / indiciul</button>
+        <div id="hintBox" class="hint-content">${escapeHtml(it.hint)}</div>
+      </div>`;
+    }
+
+    // ---- RENDER BY TYPE ----
+    if (it.type === "mcq") {
+      it.questions.forEach((q, qIdx) => {
+        html += `<div class="mcq-block"><div class="mcq-q">${escapeHtml(q.q)}</div><div class="mcq-opts">`;
+        ["a", "b", "c", "d"].forEach(l => {
+          const checked = ans[qIdx] === l ? "checked" : "";
+          let cls = "mcq-opt";
+          if (isVer) {
+            if (l === q.ans) cls += " is-ok";
+            else if (ans[qIdx] === l && l !== q.ans) cls += " is-bad";
+          }
+          html += `<label class="${cls}">
+            <input type="radio" name="mcq_${qIdx}" value="${l}" ${checked} />
+            <span><strong>${l})</strong> ${escapeHtml(q.opts[l])}</span>
+          </label>`;
+        });
+        html += `</div></div>`;
+      });
+    } else if (it.type === "match") {
+      it.pairs.forEach((p, pIdx) => {
+        const cur = ans[pIdx] || "";
+        const ok = isVer && cur === p.ans;
+        const bad = isVer && cur !== p.ans;
+        html += `<div class="match-row ${ok ? "is-ok" : (bad ? "is-bad" : "")}">
+          <div style="font-size:14.2px; font-weight:500;">${escapeHtml(p.text)}</div>
+          <select class="match-sel" data-pidx="${pIdx}">
+            <option value="">— Alege categoria —</option>
+            ${it.groups.map(g => `<option value="${escapeHtml(g)}" ${cur === g ? "selected" : ""}>${escapeHtml(g)}</option>`).join("")}
+          </select>
+          ${bad ? `<div class="match-feedback">✗ Corect: ${escapeHtml(p.ans)}</div>` : ""}
+        </div>`;
+      });
+    } else if (it.type === "tf") {
+      const opt1 = it.mode === "AF" ? "A" : "Da";
+      const opt2 = it.mode === "AF" ? "F" : "Nu";
+      it.statements.forEach((st, sIdx) => {
+        const chosen = ans["c_" + sIdx] || "";
+        const fixVal = ans["f_" + sIdx] || "";
+        const ok = isVer && chosen === st.ans;
+        const bad = isVer && chosen !== st.ans;
+        const needFix = (chosen === opt2) || (isVer && st.ans === opt2);
+
+        html += `<div class="tf-row ${ok ? "is-ok" : (bad ? "is-bad" : "")}">
+          <div class="tf-top">
+            <div class="tf-text">${st.text}</div>
+            <div class="tf-btns">
+              <button type="button" class="tf-btn ${chosen === opt1 ? "selected" : ""}" data-sidx="${sIdx}" data-val="${opt1}">${opt1}</button>
+              <button type="button" class="tf-btn ${chosen === opt2 ? "selected" : ""}" data-sidx="${sIdx}" data-val="${opt2}">${opt2}</button>
+            </div>
+          </div>`;
+        if (needFix) {
+          html += `<div class="tf-fix-wrap">
+            <input type="text" class="tf-fix-inp" data-sidx="${sIdx}" value="${escapeHtml(fixVal)}" placeholder="Scrie formularea corectă în locul cuvintelor evidențiate..." />
+          </div>`;
+        }
+        if (isVer) {
+          const verdict = chosen === st.ans
+            ? `✓ Alegere corectă (${st.ans})`
+            : `✗ Răspuns corect: ${st.ans}`;
+          html += `<div class="model-box"><strong>${verdict}</strong>${st.fix ? `\nCorectare din barem: ${escapeHtml(st.fix)}` : ""}</div>`;
+          if (chosen === st.ans && st.ans === opt2) {
+            const curSelf = selfMap[sIdx] !== undefined ? selfMap[sIdx] : 0;
+            html += `<div class="self-score-row">
+              <span>Autoevaluare corectare text (+1p):</span>
+              <button type="button" class="pt-chip ${curSelf === 0 ? "active" : ""}" data-self-idx="${sIdx}" data-pts="0">0p</button>
+              <button type="button" class="pt-chip ${curSelf === 1 ? "active" : ""}" data-self-idx="${sIdx}" data-pts="1">+1p corect</button>
+            </div>`;
+          }
+        }
+        html += `</div>`;
+      });
+    } else if (it.type === "problem") {
+      it.inputs.forEach((inp, iIdx) => {
+        const cur = ans["in_" + iIdx] || "";
+        const u = normAnswer(cur);
+        const ok = isVer && u && inp.accept.map(normAnswer).includes(u);
+        const bad = isVer && !ok;
+        html += `<div class="prob-input-row ${ok ? "is-ok" : (bad ? "is-bad" : "")}">
+          <label style="font-weight:600; font-size:14.2px;">${escapeHtml(inp.label)}</label>
+          <input type="text" class="prob-inp" data-iidx="${iIdx}" value="${escapeHtml(cur)}" placeholder="Scrie rezultatul..." autocomplete="off" />
+          ${bad ? `<div class="match-feedback">✗ Răspuns acceptat: ${escapeHtml(inp.display)}</div>` : ""}
+        </div>`;
+      });
+      html += `<div class="part-block">
+        <div class="part-label"><span>Ciornă / pașii de calcul (opțional):</span></div>
+        <textarea id="probScratch" rows="3" placeholder="Notează aici calculele intermediare...">${escapeHtml(ans.scratch || "")}</textarea>
+      </div>`;
+      if (isVer) {
+        html += `<div class="model-box"><strong>Rezolvare completă pas cu pas:</strong>\n${escapeHtml(it.solution)}</div>`;
+      }
+    } else if (it.type === "structured") {
+      it.parts.forEach((p, pIdx) => {
+        const cur = ans["p_" + pIdx] || "";
+        const rows = p.rows || (p.multiline ? 3 : 1);
+        html += `<div class="part-block">
+          <div class="part-label">
+            <span>${escapeHtml(p.label)}</span>
+            <span class="part-pts-badge">${p.pts} p.</span>
+          </div>`;
+        if (p.multiline || rows > 1) {
+          html += `<textarea class="part-inp" data-pidx="${pIdx}" rows="${rows}" placeholder="Scrie răspunsul tău aici...">${escapeHtml(cur)}</textarea>`;
+        } else {
+          html += `<input type="text" class="part-inp" data-pidx="${pIdx}" value="${escapeHtml(cur)}" placeholder="Scrie răspunsul tău aici..." autocomplete="off" />`;
+        }
+        if (isVer) {
+          const curSelf = selfMap[pIdx];
+          html += `<div class="model-box"><strong>Răspuns-model din barem (${p.pts} p.):</strong>\n${escapeHtml(p.model)}</div>`;
+          html += `<div class="self-score-row"><span>Câte puncte îți acorzi?</span>`;
+          for (let k = 0; k <= p.pts; k++) {
+            html += `<button type="button" class="pt-chip ${curSelf === k ? "active" : ""}" data-self-idx="${pIdx}" data-pts="${k}">${k}p</button>`;
+          }
+          html += `</div>`;
+        }
+        html += `</div>`;
+      });
+    }
+
+    // Barem Summary when verified
+    if (isVer) {
+      const earned = getItemEarnedPoints(it);
+      html += `<div class="barem-summary">
+        <div class="score-result-pill">Scor item: ${earned} / ${it.points} puncte</div>
+        <div><strong>Criterii barem oficial:</strong> ${escapeHtml(it.barem)}</div>
+      </div>`;
+    }
+
+    // Bottom Actions
+    html += `<div class="item-actions">
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button type="button" id="btnPrevItem" class="btn btn-outline" ${idx === 0 ? "disabled style='opacity:0.5; cursor:not-allowed;'" : ""}>← Anterior</button>
+        <button type="button" id="btnNextItem" class="btn btn-outline" ${idx >= list.length - 1 ? "disabled style='opacity:0.5; cursor:not-allowed;'" : ""}>Următor →</button>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        ${isVer ? `<button type="button" id="btnRedoItem" class="btn btn-outline">↻ Reia itemul</button>` : ""}
+        <button type="button" id="btnVerifyItem" class="btn btn-green">${isVer ? "Actualizează verificarea ✓" : "Verifică și arată baremul ✓"}</button>
+      </div>
+    </div>`;
+
+    html += `</div>`;
+    ws.innerHTML = html;
+
+    // Bind events inside workspace
+    bindItemEvents(it, list, idx);
+    updateSimBar();
+  }
+
+  function bindItemEvents(it, list, idx) {
+    const ws = $("itemWorkspace");
+    const ans = app.sessionAns[it.id];
+    const selfMap = app.selfScores[it.id];
+
+    // Lightbox zoom
+    ws.querySelectorAll(".zoomable-img").forEach(img => {
+      img.addEventListener("click", () => {
+        $("lightboxImg").src = img.src;
+        $("lightbox").classList.add("show");
+      });
+    });
+
+    // Hint toggle
+    const btnHint = $("btnToggleHint");
+    if (btnHint) {
+      btnHint.addEventListener("click", () => {
+        const hb = $("hintBox");
+        hb.classList.toggle("show");
+        btnHint.textContent = hb.classList.contains("show") ? "💡 Ascunde indiciul" : "💡 Arată formula / indiciul";
+      });
+    }
+
+    // MCQ inputs
+    if (it.type === "mcq") {
+      it.questions.forEach((_, qIdx) => {
+        ws.querySelectorAll(`input[name="mcq_${qIdx}"]`).forEach(radio => {
+          radio.addEventListener("change", () => { ans[qIdx] = radio.value; });
+        });
+      });
+    }
+
+    // Match selects
+    ws.querySelectorAll(".match-sel").forEach(sel => {
+      sel.addEventListener("change", () => {
+        ans[Number(sel.getAttribute("data-pidx"))] = sel.value;
+      });
+    });
+
+    // TF buttons & fix inputs
+    ws.querySelectorAll(".tf-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const sIdx = btn.getAttribute("data-sidx");
+        ans["c_" + sIdx] = btn.getAttribute("data-val");
+        renderCurrentItem();
+      });
+    });
+    ws.querySelectorAll(".tf-fix-inp").forEach(inp => {
+      inp.addEventListener("input", () => {
+        ans["f_" + inp.getAttribute("data-sidx")] = inp.value;
+      });
+    });
+
+    // Problem inputs
+    ws.querySelectorAll(".prob-inp").forEach(inp => {
+      inp.addEventListener("input", () => {
+        ans["in_" + inp.getAttribute("data-iidx")] = inp.value;
+      });
+    });
+    const scratch = $("probScratch");
+    if (scratch) {
+      scratch.addEventListener("input", () => { ans.scratch = scratch.value; });
+    }
+
+    // Structured inputs
+    ws.querySelectorAll(".part-inp").forEach(inp => {
+      inp.addEventListener("input", () => {
+        ans["p_" + inp.getAttribute("data-pidx")] = inp.value;
+      });
+    });
+
+    // Self-score point chips
+    ws.querySelectorAll(".pt-chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        const pIdx = chip.getAttribute("data-self-idx");
+        const pts = Number(chip.getAttribute("data-pts"));
+        selfMap[pIdx] = pts;
+        const earned = getItemEarnedPoints(it);
+        progress[it.id] = { done: true, earned, max: it.points };
+        saveProgress();
+        renderCurrentItem();
+      });
+    });
+
+    // Verify button
+    $("btnVerifyItem").addEventListener("click", () => {
+      app.verified[it.id] = true;
+      const earned = getItemEarnedPoints(it);
+      progress[it.id] = { done: true, earned, max: it.points };
+      saveProgress();
+      renderNumGrid();
+      renderCurrentItem();
+    });
+
+    // Redo button
+    const btnRedo = $("btnRedoItem");
+    if (btnRedo) {
+      btnRedo.addEventListener("click", () => {
+        app.sessionAns[it.id] = {};
+        delete app.verified[it.id];
+        app.selfScores[it.id] = {};
+        renderNumGrid();
+        renderCurrentItem();
+      });
+    }
+
+    // Prev / Next
+    $("btnPrevItem").addEventListener("click", () => {
+      if (idx > 0) {
+        if (app.mode === "sim") app.simIdx--;
+        else app.currentIdx--;
+        renderNumGrid();
+        renderCurrentItem();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+    $("btnNextItem").addEventListener("click", () => {
+      if (idx < list.length - 1) {
+        if (app.mode === "sim") app.simIdx++;
+        else app.currentIdx++;
+        renderNumGrid();
+        renderCurrentItem();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+  }
+
+  // Lightbox close
+  $("lightbox").addEventListener("click", () => {
+    $("lightbox").classList.remove("show");
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") $("lightbox").classList.remove("show");
+  });
+
+  // Boot
+  updateHeroProgress();
+  applyFilters();
+})();
+</script>
+</body>
+</html>
