@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teze Semestriale la Geografie (Clasele X–XII) — Antrenor Interactiv, Ghiduri &amp; Bănci PDF</title>
+  <style>
+    :root {
+      --primary: #1e3a5f;
+      --primary-hover: #142842;
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-soft: #e0f2fe;
+      --teal: #0f766e;
+      --teal-soft: #f0fdfa;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --green-border: #bbf7d0;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --purple: #6b21a8;
+      --purple-soft: #f3e8ff;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f2942 0%, #1e3a5f 50%, #0284c7 100%);
+      color: #fff;
+      padding: 28px 20px 30px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16);
+    }
+    .hero-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .hero-pill {
+      display: inline-block;
+      background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 4px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.45px;
+      margin-bottom: 8px;
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 27px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+    .hero p {
+      margin: 0;
+      color: #e0f2fe;
+      font-size: 14.5px;
+      max-width: 650px;
+    }
+    .hero-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .global-progress {
+      background: rgba(15, 23, 42, 0.34);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 13px;
+      padding: 11px 16px;
+      min-width: 230px;
+      font-size: 13px;
+    }
+    .gp-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: center;
+    }
+    .gp-bar-bg {
+      height: 7px;
+      background: rgba(255,255,255,0.22);
+      border-radius: 99px;
+      margin-top: 7px;
+      overflow: hidden;
+    }
+    .gp-bar-fill {
+      height: 100%;
+      background: #4ade80;
+      width: 0%;
+      transition: width 0.35s ease;
+    }
+    .hero-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border: none;
+      border-radius: 9px;
+      padding: 10px 15px;
+      font-size: 13.8px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-accent:hover { background: var(--accent-hover); }
+    .btn-teal { background: var(--teal); color: #fff; }
+    .btn-teal:hover { background: #115e59; }
+    .btn-green { background: var(--green); color: #fff; }
+    .btn-green:hover { background: #166534; }
+    .btn-amber { background: #f59e0b; color: #0f172a; }
+    .btn-amber:hover { background: #d97706; color: #fff; }
+    .btn-outline {
+      background: #fff;
+      color: var(--primary);
+      border: 1.5px solid var(--border);
+    }
+    .btn-outline:hover { border-color: var(--primary); background: #f8fafc; }
+    .btn-ghost-light {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 7px 13px;
+      font-size: 13px;
+    }
+    .btn-ghost-light:hover { background: rgba(255,255,255,0.24); }
+    .btn-sm { padding: 8px 12px; font-size: 13px; }
+
+    /* Main Container */
+    .container {
+      max-width: 1160px;
+      margin: 22px auto 52px;
+      padding: 0 16px;
+    }
+
+    /* Mode Info Strip */
+    .dual-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .dual-box {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 13px;
+      padding: 14px 18px;
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    }
+    .dual-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .dual-icon.blue { background: var(--accent-soft); }
+    .dual-icon.amber { background: var(--amber-soft); }
+    .dual-box h3 {
+      margin: 0 0 3px;
+      font-size: 14.5px;
+      color: var(--primary);
+    }
+    .dual-box p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Filter Bar */
+    .filter-panel {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 22px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+    }
+    .filter-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .chip {
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      color: #334155;
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.12s;
+      font-family: inherit;
+    }
+    .chip:hover { border-color: var(--accent); color: var(--accent); }
+    .chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    /* Module Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .mod-card {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 20px 22px;
+      box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .mod-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.09);
+    }
+    .mod-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+    }
+    .mod-card.session-iarna::before {
+      background: linear-gradient(90deg, #0284c7, #38bdf8);
+    }
+    .mod-card.session-vara::before {
+      background: linear-gradient(90deg, #d97706, #f59e0b);
+    }
+    .mod-card.session-bac::before {
+      background: linear-gradient(90deg, #7c3aed, #a855f7);
+    }
+
+    .mod-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .b-class { background: var(--primary); color: #fff; }
+    .b-iarna { background: #e0f2fe; color: #075985; }
+    .b-vara { background: #fef3c7; color: #92400e; }
+    .b-bac { background: var(--purple-soft); color: var(--purple); }
+    .b-teal { background: #ccfbf1; color: #115e59; }
+    .b-green { background: #dcfce7; color: #166534; }
+    .b-count { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+
+    .mod-title {
+      margin: 0 0 6px;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .mod-desc {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .topic-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 14px;
+    }
+    .topic-pill {
+      font-size: 11.8px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      color: #334155;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    /* Card progress */
+    .card-prog {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 9px 12px;
+      margin-bottom: 14px;
+      font-size: 12.5px;
+    }
+    .card-prog-top {
+      display: flex;
+      justify-content: space-between;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .card-prog-top strong { color: var(--green); }
+    .card-prog-bar {
+      height: 6px;
+      background: #e2e8f0;
+      border-radius: 99px;
+      margin-top: 6px;
+      overflow: hidden;
+    }
+    .card-prog-fill {
+      height: 100%;
+      background: #16a34a;
+      width: 0%;
+      transition: width 0.35s ease;
+    }
+
+    .mod-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .mod-actions-secondary {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    /* Section Headings */
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 30px 0 14px;
+    }
+    .sec-head h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .sec-sub {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Class Word Guides Grid */
+    .guides-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .guide-doc-card {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 15px;
+      padding: 18px 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .guide-doc-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+    }
+    .guide-doc-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+    }
+    .guide-doc-card.g10::before { background: linear-gradient(90deg, #1e3a5f, #0284c7); }
+    .guide-doc-card.g11::before { background: linear-gradient(90deg, #1e3a5f, #0f766e); }
+    .guide-doc-card.g12::before { background: linear-gradient(90deg, #1e3a5f, #15803d); }
+
+    .guide-doc-card h3 {
+      margin: 8px 0 5px;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .guide-doc-card p {
+      margin: 0 0 12px;
+      font-size: 13.2px;
+      color: var(--muted);
+    }
+    .guide-doc-meta {
+      font-size: 12.2px;
+      color: #334155;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 8px 10px;
+      margin-bottom: 13px;
+    }
+
+    /* Quick Guide Tabs Panel */
+    .guide-card {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 20px 22px;
+      box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+      margin-bottom: 26px;
+    }
+    .guide-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .guide-tab {
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      color: #334155;
+      border-radius: 9px;
+      padding: 7px 14px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .guide-tab:hover { border-color: var(--accent); color: var(--accent); }
+    .guide-tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .guide-pane { display: none; }
+    .guide-pane.active { display: block; }
+
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .rule-tile {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .rule-tile strong {
+      display: block;
+      color: var(--primary);
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+    .rule-tile span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .guide-list {
+      margin: 0;
+      padding-left: 19px;
+      font-size: 14px;
+      color: #1e293b;
+    }
+    .guide-list li { margin-bottom: 8px; }
+    .guide-list li:last-child { margin-bottom: 0; }
+
+    .pane-doc-bar {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed #cbd5e1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.2px;
+      color: var(--muted);
+    }
+
+    /* Extra Resources Grid */
+    .res-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 14px;
+    }
+    .res-card {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 16px 18px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+      transition: all 0.15s ease;
+    }
+    .res-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+    .res-card h3 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      color: var(--primary);
+    }
+    .res-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .res-link {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 20px 16px 34px;
+      border-top: 1px solid #e2e8f0;
+      background: #fff;
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 880px) {
+      .cards-grid, .dual-strip, .rules-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 22px; }
+      .hero-right { width: 100%; }
+      .global-progress { flex: 1; }
+    }
+    @media (max-width: 480px) {
+      .mod-actions-secondary { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-pill">IP LT „Mihai Eminescu” Cimișlia • Geografie • Clasele X–XII</div>
+        <h1>Pregătire pentru Tezele Semestriale la Geografie</h1>
+        <p>Portal unificat cu ambele forme de evaluare: antrenoare digitale interactive (autoverificare și simulare cronometrată de 90 minute), ghiduri dedicate pe clase și bănci oficiale PDF cu bareme.</p>
+      </div>
+      <div class="hero-right">
+        <div class="global-progress">
+          <div class="gp-top">
+            <span>Progres total exersare</span>
+            <strong id="globalProgText">0 / 501</strong>
+          </div>
+          <div class="gp-bar-bg">
+            <div class="gp-bar-fill" id="globalProgFill"></div>
+          </div>
+        </div>
+        <div class="hero-btns">
+          <a href="#ghid" class="btn btn-ghost-light">📘 Ghiduri pe clase (Word)</a>
+          <a href="https://drive.google.com/drive/folders/1SfOeN0EzkKJbSRTerE05d-euAC2naMNz" target="_blank" rel="noopener" class="btn btn-ghost-light">📁 Dosar Google Drive</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Dual Evaluation Format Info -->
+    <section class="dual-strip">
+      <div class="dual-box">
+        <div class="dual-icon blue">💻</div>
+        <div>
+          <h3>1. Antrenor digital interactiv (501 itemi)</h3>
+          <p>Exersează pe domenii (Cunoaștere, Aplicare, Integrare), pe teme sau generează o simulare completă de teză (90 min) cu autoverificare, hărți măribile și salvare automată a progresului.</p>
+        </div>
+      </div>
+      <div class="dual-box">
+        <div class="dual-icon amber">📄</div>
+        <div>
+          <h3>2. Ghiduri Word pe clase &amp; bănci oficiale PDF</h3>
+          <p>Deschide sau descarcă ghidul dedicat clasei tale (elaborat în baza Proiectării de lungă durată) și băncile oficiale PDF cu bareme complete pentru lucru pe caiet cu atlasul școlar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="filter-panel">
+      <div class="filter-group">
+        <span class="filter-label">Clasa:</span>
+        <button class="chip active" data-cls="all">Toate clasele</button>
+        <button class="chip" data-cls="10">Clasa a X-a</button>
+        <button class="chip" data-cls="11">Clasa a XI-a</button>
+        <button class="chip" data-cls="12">Clasa a XII-a</button>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label">Sesiunea:</span>
+        <button class="chip active" data-ses="all">Ambele sesiuni</button>
+        <button class="chip" data-ses="iarna">❄️ Iarnă</button>
+        <button class="chip" data-ses="vara">☀️ Vară</button>
+      </div>
+    </section>
+
+    <!-- Modules Cards Grid -->
+    <section class="cards-grid" id="cardsGrid">
+
+      <!-- Clasa X Iarna -->
+      <article class="mod-card session-iarna" data-cls="10" data-ses="iarna" data-key="geo10_iarna_v1_progress" data-total="100">
+        <div>
+          <div class="mod-top">
+            <div class="badges">
+              <span class="badge b-class">Clasa a X-a</span>
+              <span class="badge b-iarna">❄️ Sesiunea de iarnă</span>
+            </div>
+            <span class="badge b-count">100 itemi</span>
+          </div>
+          <h2 class="mod-title">Geografie — Clasa a X-a (Iarnă)</h2>
+          <p class="mod-desc">Unitățile 1–2: Pământul ca corp cosmic, cartografie și calcule de oră/distanță, litosfera și relieful Terrei.</p>
+          <div class="topic-pills">
+            <span class="topic-pill">Sistemul Solar &amp; mișcările Terrei</span>
+            <span class="topic-pill">Scări &amp; oră locală</span>
+            <span class="topic-pill">Roci &amp; tectonică</span>
+            <span class="topic-pill">Relief endogen/exogen</span>
+          </div>
+        </div>
+        <div>
+          <div class="card-prog">
+            <div class="card-prog-top">
+              <span>Progres salvat pe dispozitiv</span>
+              <strong class="cp-txt">0 / 100</strong>
+            </div>
+            <div class="card-prog-bar"><div class="card-prog-fill"></div></div>
+          </div>
+          <div class="mod-actions">
+            <a href="geografie_10_iarna.html" class="btn btn-primary">▶ Deschide antrenorul interactiv</a>
+            <div class="mod-actions-secondary">
+              <a href="https://drive.google.com/file/d/1nw74ddU9ft9E7v3F_DcdAKHLSqSfEWVe/view" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📄 Vezi PDF</a>
+              <a href="https://drive.google.com/uc?export=download&id=1nw74ddU9ft9E7v3F_DcdAKHLSqSfEWVe" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⬇ Descarcă PDF</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Clasa X Vara -->
+      <article class="mod-card session-vara" data-cls="10" data-ses="vara" data-key="geo10_vara_v1_progress" data-total="100">
+        <div>
+          <div class="mod-top">
+            <div class="badges">
+              <span class="badge b-class">Clasa a X-a</span>
+              <span class="badge b-vara">☀️ Sesiunea de vară</span>
+            </div>
+            <span class="badge b-count">100 itemi</span>
+          </div>
+          <h2 class="mod-title">Geografie — Clasa a X-a (Vară)</h2>
+          <p class="mod-desc">Atmosfera, vremea și clima (hărți sinoptice, climograme), hidrosfera, biosfera și solul, mediile geografice și hazardele naturale.</p>
+          <div class="topic-pills">
+            <span class="topic-pill">Atmosfera &amp; climograme</span>
+            <span class="topic-pill">Hidrosfera</span>
+            <span class="topic-pill">Biosfera &amp; solul</span>
+            <span class="topic-pill">Medii &amp; hazarde naturale</span>
+          </div>
+        </div>
+        <div>
+          <div class="card-prog">
+            <div class="card-prog-top">
+              <span>Progres salvat pe dispozitiv</span>
+              <strong class="cp-txt">0 / 100</strong>
+            </div>
+            <div class="card-prog-bar"><div class="card-prog-fill"></div></div>
+          </div>
+          <div class="mod-actions">
+            <a href="geografie_10_vara.html" class="btn btn-amber">▶ Deschide antrenorul interactiv</a>
+            <div class="mod-actions-secondary">
+              <a href="https://drive.google.com/file/d/1dKmke44aaVWYpFtX4Vd8_UY-0dW3rXCE/view" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📄 Vezi PDF</a>
+              <a href="https://drive.google.com/uc?export=download&id=1dKmke44aaVWYpFtX4Vd8_UY-0dW3rXCE" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⬇ Descarcă PDF</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Clasa XI Iarna -->
+      <article class="mod-card session-iarna" data-cls="11" data-ses="iarna" data-key="geo11_iarna_v1_progress" data-total="101">
+        <div>
+          <div class="mod-top">
+            <div class="badges">
+              <span class="badge b-class">Clasa a XI-a</span>
+              <span class="badge b-iarna">❄️ Sesiunea de iarnă</span>
+            </div>
+            <span class="badge b-count">101 itemi</span>
+          </div>
+          <h2 class="mod-title">Geografie — Clasa a XI-a (Iarnă)</h2>
+          <p class="mod-desc">Unitățile 1–2: Harta politică a lumii, tipologia statelor și conflicte teritoriale, condițiile și resursele naturale ale Terrei.</p>
+          <div class="topic-pills">
+            <span class="topic-pill">Harta politică &amp; IDU</span>
+            <span class="topic-pill">Conflicte teritoriale</span>
+            <span class="topic-pill">Resurse agroclimatice &amp; apă</span>
+            <span class="topic-pill">Resurse minerale &amp; sol</span>
+          </div>
+        </div>
+        <div>
+          <div class="card-prog">
+            <div class="card-prog-top">
+              <span>Progres salvat pe dispozitiv</span>
+              <strong class="cp-txt">0 / 101</strong>
+            </div>
+            <div class="card-prog-bar"><div class="card-prog-fill"></div></div>
+          </div>
+          <div class="mod-actions">
+            <a href="geografie_11_iarna.html" class="btn btn-primary">▶ Deschide antrenorul interactiv</a>
+            <div class="mod-actions-secondary">
+              <a href="https://drive.google.com/file/d/1uny4iZhMLKYKjVAdSACz3k-VgRoH9ArX/view" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📄 Vezi PDF</a>
+              <a href="https://drive.google.com/uc?export=download&id=1uny4iZhMLKYKjVAdSACz3k-VgRoH9ArX" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⬇ Descarcă PDF</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Clasa XI Vara -->
+      <article class="mod-card session-vara" data-cls="11" data-ses="vara" data-key="geo11_vara_v1_progress" data-total="100">
+        <div>
+          <div class="mod-top">
+            <div class="badges">
+              <span class="badge b-class">Clasa a XI-a</span>
+              <span class="badge b-vara">☀️ Sesiunea de vară</span>
+            </div>
+            <span class="badge b-count">100 itemi</span>
+          </div>
+          <h2 class="mod-title">Geografie — Clasa a XI-a (Vară)</h2>
+          <p class="mod-desc">Industria mondială, servicii, transport și turism, organizații economice, caracterizarea statelor Europei și extraeuropene, piramide demografice.</p>
+          <div class="topic-pills">
+            <span class="topic-pill">Industria &amp; servicii</span>
+            <span class="topic-pill">UE, USMCA, ASEAN, OPEC</span>
+            <span class="topic-pill">Statele Europei</span>
+            <span class="topic-pill">State extraeuropene</span>
+          </div>
+        </div>
+        <div>
+          <div class="card-prog">
+            <div class="card-prog-top">
+              <span>Progres salvat pe dispozitiv</span>
+              <strong class="cp-txt">0 / 100</strong>
+            </div>
+            <div class="card-prog-bar"><div class="card-prog-fill"></div></div>
+          </div>
+          <div class="mod-actions">
+            <a href="geografie_11_vara.html" class="btn btn-amber">▶ Deschide antrenorul interactiv</a>
+            <div class="mod-actions-secondary">
+              <a href="https://drive.google.com/file/d/1I9gL7m69cFvSMyS6USnrDE0-uQTKHxp-/view" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📄 Vezi PDF</a>
+              <a href="https://drive.google.com/uc?export=download&id=1I9gL7m69cFvSMyS6USnrDE0-uQTKHxp-" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⬇ Descarcă PDF</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Clasa XII Iarna -->
+      <article class="mod-card session-iarna" data-cls="12" data-ses="iarna" data-key="geo12_iarna_v1_progress" data-total="100">
+        <div>
+          <div class="mod-top">
+            <div class="badges">
+              <span class="badge b-class">Clasa a XII-a</span>
+              <span class="badge b-iarna">❄️ Sesiunea de iarnă</span>
+            </div>
+            <span class="badge b-count">100 itemi</span>
+          </div>
+          <h2 class="mod-title">Geografie — Clasa a XII-a (Iarnă)</h2>
+          <p class="mod-desc">Unitățile 1–2: Învelișul și mediul geografic, mediul R. Moldova, poluare, monitoring ecologic și arii naturale protejate.</p>
+          <div class="topic-pills">
+            <span class="topic-pill">Legitățile învelișului geografic</span>
+            <span class="topic-pill">Mediul R. Moldova</span>
+            <span class="topic-pill">Calitatea &amp; poluarea mediului</span>
+            <span class="topic-pill">Arii protejate</span>
+          </div>
+        </div>
+        <div>
+          <div class="card-prog">
+            <div class="card-prog-top">
+              <span>Progres salvat pe dispozitiv</span>
+              <strong class="cp-txt">0 / 100</strong>
+            </div>
+            <div class="card-prog-bar"><div class="card-prog-fill"></div></div>
+          </div>
+          <div class="mod-actions">
+            <a href="geografie_12_iarna.html" class="btn btn-primary">▶ Deschide antrenorul interactiv</a>
+            <div class="mod-actions-secondary">
+              <a href="https://drive.google.com/file/d/1-9ktijHuHPg_LE7Zn0NMktuumJXABy6Q/view" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📄 Vezi PDF</a>
+              <a href="https://drive.google.com/uc?export=download&id=1-9ktijHuHPg_LE7Zn0NMktuumJXABy6Q" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⬇ Descarcă PDF</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Clasa XII BAC (Sesiunea de vara) -->
+      <article class="mod-card session-bac" data-cls="12" data-ses="vara">
+        <div>
+          <div class="mod-top">
+            <div class="badges">
+              <span class="badge b-class">Clasa a XII-a</span>
+              <span class="badge b-bac">🎓 Examen de BAC</span>
+            </div>
+            <span class="badge b-count">2022–2026</span>
+          </div>
+          <h2 class="mod-title">Bacalaureat — Clasa a XII-a (Vară)</h2>
+          <p class="mod-desc">În semestrul II, absolvenții clasei a XII-a susțin examenul național de Bacalaureat. Accesează portalul dedicat cu teste oficiale PDF, bareme și teste digitale interactive.</p>
+          <div class="topic-pills">
+            <span class="topic-pill">Teste oficiale 2022–2026</span>
+            <span class="topic-pill">Bareme de corectare</span>
+            <span class="topic-pill">Teste digitale interactive</span>
+            <span class="topic-pill">Resurse clasa a XII-a</span>
+          </div>
+        </div>
+        <div>
+          <div class="mod-actions">
+            <a href="https://frostbyte-md.github.io/Teste-de-BAC-la-geografie/index.html" target="_blank" rel="noopener" class="btn btn-accent">🎓 Deschide portalul BAC Geografie</a>
+            <div class="mod-actions-secondary">
+              <a href="https://frostbyte-md.github.io/Paginile-claselor/index_clasa_12.html" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📚 Resurse Clasa XII</a>
+              <a href="https://drive.google.com/drive/folders/1SfOeN0EzkKJbSRTerE05d-euAC2naMNz" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📁 Dosar Drive</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Guide Section (3 Dedicated Class Word Guides + Synchronized Summary Tabs) -->
+    <div class="sec-head" id="ghid">
+      <h2>📘 Ghiduri de pregătire pentru teza semestrială (Word .docx)</h2>
+      <span class="sec-sub">Elaborate în baza Proiectărilor de lungă durată (teme, nomenclatură, formule și fișe de verificare)</span>
+    </div>
+
+    <section class="guides-grid" id="guidesGrid">
+      <!-- Ghid Clasa 10 -->
+      <article class="guide-doc-card g10" data-cls="10">
+        <div>
+          <div class="badges">
+            <span class="badge b-class">Clasa a X-a</span>
+            <span class="badge b-iarna">Word .docx</span>
+          </div>
+          <h3>Ghid de pregătire — Clasa a X-a</h3>
+          <p>Geografie fizică generală: toate cele 7 unități de învățare (68 ore), împărțite pe Semestrul I (Teza de iarnă) și Semestrul II (Teza de vară).</p>
+          <div class="guide-doc-meta">
+            <strong>Include:</strong> lista completă a lecțiilor, nomenclatura obligatorie pe hartă (relief &amp; hidrosferă), formule de calcul (scară, oră, gradient termic) și checklist.
+          </div>
+        </div>
+        <div class="mod-actions-secondary">
+          <a href="https://drive.google.com/file/d/1uaqVDvyHspBLwuIzmtXPxgckVT2SJxUm/view" target="_blank" rel="noopener" class="btn btn-accent btn-sm">📄 Vezi Ghidul</a>
+          <a href="https://drive.google.com/uc?export=download&id=1uaqVDvyHspBLwuIzmtXPxgckVT2SJxUm" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⬇ Descarcă .docx</a>
+        </div>
+      </article>
+
+      <!-- Ghid Clasa 11 -->
+      <article class="guide-doc-card g11" data-cls="11">
+        <div>
+          <div class="badges">
+            <span class="badge b-class">Clasa a XI-a</span>
+            <span class="badge b-teal">Word .docx</span>
+          </div>
+          <h3>Ghid de pregătire — Clasa a XI-a</h3>
+          <p>Geografia umană a lumii: toate cele 6 unități de învățare (68 ore), structurate pe Semestrul I (Teza de iarnă) și Semestrul II (Teza de vară).</p>
+          <div class="guide-doc-meta">
+            <strong>Include:</strong> harta politică, resurse naturale, populație, ramuri economice, statele lumii, bazine/porturi obligatorii, formule demografice &amp; energetice și checklist.
+          </div>
+        </div>
+        <div class="mod-actions-secondary">
+          <a href="https://drive.google.com/file/d/1u_hq9HtGtGFkrG6FygA-apwfyBnv0uUz/view" target="_blank" rel="noopener" class="btn btn-teal btn-sm">📄 Vezi Ghidul</a>
+          <a href="https://drive.google.com/uc?export=download&id=1u_hq9HtGtGFkrG6FygA-apwfyBnv0uUz" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⬇ Descarcă .docx</a>
+        </div>
+      </article>
+
+      <!-- Ghid Clasa 12 -->
+      <article class="guide-doc-card g12" data-cls="12">
+        <div>
+          <div class="badges">
+            <span class="badge b-class">Clasa a XII-a</span>
+            <span class="badge b-green">Word .docx</span>
+          </div>
+          <h3>Ghid de pregătire — Clasa a XII-a</h3>
+          <p>Geografia mediului: toate cele 4 unități de învățare (33 ore), delimitate între Teza de iarnă (Unitățile 1–2) și pregătirea pentru BAC (Unitățile 3–4).</p>
+          <div class="guide-doc-meta">
+            <strong>Include:</strong> legitățile învelișului geografic, calitatea și protecția mediului, parcurile naționale, obiectivele UNESCO și ariile protejate ale R. Moldova.
+          </div>
+        </div>
+        <div class="mod-actions-secondary">
+          <a href="https://drive.google.com/file/d/1GGUhgaioVV2e0xZi9os7eXtHvr5yXkOt/view" target="_blank" rel="noopener" class="btn btn-green btn-sm">📄 Vezi Ghidul</a>
+          <a href="https://drive.google.com/uc?export=download&id=1GGUhgaioVV2e0xZi9os7eXtHvr5yXkOt" target="_blank" rel="noopener" class="btn btn-outline btn-sm">⬇ Descarcă .docx</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Compact Rules & Topic Overview -->
+    <section class="guide-card">
+      <div class="guide-tabs" id="guideTabs">
+        <button class="guide-tab active" data-gtab="reguli" data-cls="all">⏱ Organizare &amp; reguli (90 min.)</button>
+        <button class="guide-tab" data-gtab="g10" data-cls="10">🌍 Sinteză Clasa a X-a</button>
+        <button class="guide-tab" data-gtab="g11" data-cls="11">🏭 Sinteză Clasa a XI-a</button>
+        <button class="guide-tab" data-gtab="g12" data-cls="12">🌿 Sinteză Clasa a XII-a</button>
+      </div>
+
+      <div class="guide-pane active" id="gtab-reguli">
+        <div class="rules-grid">
+          <div class="rule-tile">
+            <strong>⏱ Timp: 90 de minute</strong>
+            <span>5–10 min citirea subiectelor, 60–65 min rezolvare efectivă, ultimele 15 min verificare calcule, unități și localizări pe hartă.</span>
+          </div>
+          <div class="rule-tile">
+            <strong>🗺 Materiale obligatorii</strong>
+            <span>Atlas geografic școlar (clasele V–XI sau V–XII), două pixuri cu pastă albastră, un creion simplu și o riglă mică.</span>
+          </div>
+          <div class="rule-tile">
+            <strong>✍️ Cum obții punctaj maxim</strong>
+            <span>Scrie formula, etapele de calcul și unitățile de măsură; la explicații arată clar relația cauză → proces → consecință.</span>
+          </div>
+        </div>
+        <ul class="guide-list">
+          <li>Descarcă ghidul Word al clasei tale de mai sus și bifează pe rând temele și obiectivele pe hartă recapitulate cu atlasul școlar.</li>
+          <li>Refă problemele de calcul fără a privi rezolvarea din caiet, pentru a fixa algoritmii și unitățile de măsură.</li>
+          <li>Combină lucrul în antrenorul digital interactiv cu citirea baremelor oficiale PDF pentru a vedea exact formulările punctate.</li>
+        </ul>
+      </div>
+
+      <div class="guide-pane" id="gtab-g10">
+        <ul class="guide-list">
+          <li><strong>Semestrul I (Unitățile 1–3) — Pământul, Litosfera &amp; Elementele climatice:</strong> Sistemul Solar, forma și mișcările Pământului, scări ale hărții, calculul orei locale/zonale și al distanțelor pe meridian; structura internă, roci, tectonică, vulcani, cutremure, forme de relief endogene/exogene; structura atmosferei, temperatura pe verticală, presiune, vânturi, precipitații.</li>
+          <li><strong>Semestrul II (Unitățile 4–7) — Vremea &amp; clima, Hidrosfera, Biosfera, Solul și Mediile:</strong> hărți sinoptice, zone climatice și climograme; Oceanul Planetar (salinitate, curenți, maree), râuri, lacuri, ape subterane, ghețari; factori de pedogeneză și tipuri de sol; mediile geografice ale Terrei și hazarde naturale.</li>
+        </ul>
+        <div class="pane-doc-bar">
+          <span>Lista completă a celor 68 de ore, obiectivele pe hartă și formulele se află în documentul clasei a X-a.</span>
+          <a href="https://drive.google.com/file/d/1uaqVDvyHspBLwuIzmtXPxgckVT2SJxUm/view" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📄 Deschide Ghidul Clasa a X-a ↗</a>
+        </div>
+      </div>
+
+      <div class="guide-pane" id="gtab-g11">
+        <ul class="guide-list">
+          <li><strong>Semestrul I (Unitățile 1–3) — Harta politică, Resursele naturale, Populația &amp; Industria:</strong> modificări cantitative/calitative, tipologia statelor, conflicte teritoriale; clasificarea și evaluarea resurselor (agroclimatice, apă, bazine minerale, fond funciar); dinamica și structura populației, urbanizare, megalopolisuri; bazele agriculturii și ale ramurilor industriei mondiale.</li>
+          <li><strong>Semestrul II (Unitățile 4–6) — Servicii, Organizații economice &amp; Statele lumii:</strong> servicii, transporturi (porturi, canale, aeroporturi), turism, UE/USMCA/ASEAN/OPEC/CEMN; caracterizarea statelor Europei (Marea Britanie, Franța, Germania, România, Ucraina, Rusia) și a statelor extraeuropene (China, Japonia, India, SUA, Brazilia, Egipt, RAS, Australia).</li>
+        </ul>
+        <div class="pane-doc-bar">
+          <span>Lista completă a celor 68 de ore, bazinele/porturile obligatorii și algoritmii se află în documentul clasei a XI-a.</span>
+          <a href="https://drive.google.com/file/d/1u_hq9HtGtGFkrG6FygA-apwfyBnv0uUz/view" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📄 Deschide Ghidul Clasa a XI-a ↗</a>
+        </div>
+      </div>
+
+      <div class="guide-pane" id="gtab-g12">
+        <ul class="guide-list">
+          <li><strong>Semestrul I — Teza de iarnă (Unitățile 1–2):</strong> învelișul și mediul geografic (legități, componente abiotice/biotice/antropice, mediul R. Moldova); calitatea mediului, monitoring ecologic, protecția aerului, apei, vegetației, faunei și solului, parcurile naționale, obiectivele UNESCO (Arcul Geodezic Struve) și ariile protejate din Republica Moldova.</li>
+          <li><strong>Semestrul II — Unitățile 3–4 &amp; Pregătirea pentru BAC:</strong> problemele globale ale lumii contemporane (climatice, poluare, resurse, apă, demografie, alimentație, globalizare, hazarde, decalaje, geopolitică) și dezvoltarea sustenabilă în lume și în Republica Moldova.</li>
+        </ul>
+        <div class="pane-doc-bar">
+          <span>Lista completă a celor 33 de ore, parcurile naționale și ariile protejate ale R. Moldova se află în documentul clasei a XII-a.</span>
+          <a href="https://drive.google.com/file/d/1GGUhgaioVV2e0xZi9os7eXtHvr5yXkOt/view" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📄 Deschide Ghidul Clasa a XII-a ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Extra Portals (Synchronized with class filter & synthesis tabs) -->
+    <div class="sec-head" id="resHead">
+      <h2>🔗 Alte resurse ale disciplinei</h2>
+      <span class="sec-sub" id="resFilterLabel">Toate clasele</span>
+    </div>
+    <section class="res-grid" id="resGrid">
+      <a href="https://frostbyte-md.github.io/Paginile-claselor/index_clasa_10.html" target="_blank" rel="noopener" class="res-card" data-cls="10">
+        <div>
+          <h3>📚 Portal Resurse — Clasa a X-a</h3>
+          <p>Unități de învățare, prezentări, secvențe din manual, lucrări practice și proiectări pentru geografia fizică generală.</p>
+        </div>
+        <span class="res-link">Deschide pagina clasei a X-a →</span>
+      </a>
+      <a href="https://frostbyte-md.github.io/Paginile-claselor/index_clasa_11.html" target="_blank" rel="noopener" class="res-card" data-cls="11">
+        <div>
+          <h3>📚 Portal Resurse — Clasa a XI-a</h3>
+          <p>Unități de învățare, prezentări, secvențe din manual, lucrări practice și proiectări pentru geografia umană a lumii.</p>
+        </div>
+        <span class="res-link">Deschide pagina clasei a XI-a →</span>
+      </a>
+      <a href="https://frostbyte-md.github.io/Teste-de-BAC-la-geografie/index.html" target="_blank" rel="noopener" class="res-card" data-cls="12">
+        <div>
+          <h3>🎓 BAC la Geografie (2022–2026)</h3>
+          <p>Teste oficiale PDF cu bareme de corectare și teste digitale interactive pentru absolvenții clasei a XII-a.</p>
+        </div>
+        <span class="res-link">Deschide portalul BAC →</span>
+      </a>
+      <a href="https://frostbyte-md.github.io/Paginile-claselor/index_clasa_12.html" target="_blank" rel="noopener" class="res-card" data-cls="12">
+        <div>
+          <h3>📚 Portal Resurse — Clasa a XII-a</h3>
+          <p>Prezentări electronice, materiale de lecție și exerciții tematice pentru geografia mediului.</p>
+        </div>
+        <span class="res-link">Deschide pagina clasei a XII-a →</span>
+      </a>
+      <a href="https://drive.google.com/drive/folders/1SfOeN0EzkKJbSRTerE05d-euAC2naMNz" target="_blank" rel="noopener" class="res-card" data-cls="all">
+        <div>
+          <h3>📁 Dosar Google Drive — Teze semestriale</h3>
+          <p>Acces direct la întregul dosar cu cele 3 ghiduri Word (clasele X–XII) și cele 5 bănci oficiale PDF de itemi și bareme.</p>
+        </div>
+        <span class="res-link">Deschide dosarul Drive →</span>
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    IP LT „Mihai Eminescu”, or. Cimișlia • Geografie (Clasele X–XII) • Progresul din antrenoarele interactive se salvează automat pe dispozitivul elevului.
+  </footer>
+
+  <script>
+  (function() {
+    // 1. Live Progress Reader across all 5 interactive trainers
+    function refreshProgress() {
+      let totalDone = 0;
+      let totalMax = 0;
+
+      document.querySelectorAll(".mod-card[data-key]").forEach(card => {
+        const key = card.getAttribute("data-key");
+        const max = Number(card.getAttribute("data-total")) || 100;
+        totalMax += max;
+        let done = 0;
+        try {
+          const raw = localStorage.getItem(key);
+          if (raw) {
+            const obj = JSON.parse(raw);
+            done = Object.values(obj).filter(v => v && v.done).length;
+          }
+        } catch (e) {}
+        done = Math.min(max, done);
+        totalDone += done;
+
+        const pct = Math.round((done / max) * 100);
+        const txtEl = card.querySelector(".cp-txt");
+        const fillEl = card.querySelector(".card-prog-fill");
+        if (txtEl) txtEl.textContent = `${done} / ${max} (${pct}%)`;
+        if (fillEl) fillEl.style.width = `${pct}%`;
+      });
+
+      const gTxt = document.getElementById("globalProgText");
+      const gFill = document.getElementById("globalProgFill");
+      const gPct = totalMax > 0 ? Math.round((totalDone / totalMax) * 100) : 0;
+      if (gTxt) gTxt.textContent = `${totalDone} / ${totalMax} (${gPct}%)`;
+      if (gFill) gFill.style.width = `${gPct}%`;
+    }
+
+    // 2. Unified Class & Session Filtering across Cards, Guides, Tabs, and Bottom Resources
+    let activeCls = "all";
+    let activeSes = "all";
+
+    const CLS_LABELS = {
+      all: "Toate clasele",
+      "10": "Resurse pentru Clasa a X-a",
+      "11": "Resurse pentru Clasa a XI-a",
+      "12": "Resurse pentru Clasa a XII-a"
+    };
+
+    function refreshBottomResources(clsKey) {
+      let visibleRes = 0;
+      document.querySelectorAll("#resGrid .res-card").forEach(card => {
+        const c = card.getAttribute("data-cls");
+        const show = (c === "all" || clsKey === "all" || c === clsKey);
+        card.classList.toggle("hidden", !show);
+        if (show) visibleRes++;
+      });
+      const resLbl = document.getElementById("resFilterLabel");
+      if (resLbl) resLbl.textContent = CLS_LABELS[clsKey] || "Toate clasele";
+      const resHead = document.getElementById("resHead");
+      const resGrid = document.getElementById("resGrid");
+      if (resHead && resGrid) {
+        resHead.classList.toggle("hidden", visibleRes === 0);
+        resGrid.classList.toggle("hidden", visibleRes === 0);
+      }
+    }
+
+    function selectGuideTab(target, syncResources) {
+      let tabCls = "all";
+      document.querySelectorAll(".guide-tab").forEach(t => {
+        const isMatch = t.getAttribute("data-gtab") === target;
+        t.classList.toggle("active", isMatch);
+        if (isMatch) tabCls = t.getAttribute("data-cls") || "all";
+      });
+      document.querySelectorAll(".guide-pane").forEach(p => {
+        p.classList.toggle("active", p.id === "gtab-" + target);
+      });
+      if (syncResources) {
+        const effectiveCls = tabCls !== "all" ? tabCls : activeCls;
+        refreshBottomResources(effectiveCls);
+      }
+    }
+
+    document.querySelectorAll(".guide-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        selectGuideTab(tab.getAttribute("data-gtab"), true);
+      });
+    });
+
+    function applyAllFilters() {
+      // A. Module cards
+      document.querySelectorAll("#cardsGrid .mod-card").forEach(card => {
+        const c = card.getAttribute("data-cls");
+        const s = card.getAttribute("data-ses");
+        const show = (activeCls === "all" || c === activeCls) &&
+                     (activeSes === "all" || s === activeSes);
+        card.classList.toggle("hidden", !show);
+      });
+
+      // B. Word Guide cards (match active class)
+      document.querySelectorAll("#guidesGrid .guide-doc-card").forEach(card => {
+        const c = card.getAttribute("data-cls");
+        const show = (activeCls === "all" || c === activeCls);
+        card.classList.toggle("hidden", !show);
+      });
+
+      // C. Guide summary tabs (hide other classes when a specific class is selected)
+      document.querySelectorAll("#guideTabs .guide-tab").forEach(tab => {
+        const c = tab.getAttribute("data-cls");
+        const show = (c === "all" || activeCls === "all" || c === activeCls);
+        tab.classList.toggle("hidden", !show);
+      });
+
+      // Auto-switch active tab cleanly and sync bottom resources
+      if (activeCls === "10") selectGuideTab("g10", false);
+      else if (activeCls === "11") selectGuideTab("g11", false);
+      else if (activeCls === "12") selectGuideTab("g12", false);
+      else selectGuideTab("reguli", false);
+
+      refreshBottomResources(activeCls);
+    }
+
+    document.querySelectorAll(".chip[data-cls]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".chip[data-cls]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCls = btn.getAttribute("data-cls");
+        applyAllFilters();
+      });
+    });
+
+    document.querySelectorAll(".chip[data-ses]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".chip[data-ses]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeSes = btn.getAttribute("data-ses");
+        applyAllFilters();
+      });
+    });
+
+    refreshProgress();
+    applyAllFilters();
+    window.addEventListener("focus", refreshProgress);
+  })();
+  </script>
+</body>
+</html>
